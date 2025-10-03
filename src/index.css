@@ -1,0 +1,65 @@
+body{
+  margin:0 ; 
+}
+.header{
+  background-color: black;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.header>img
+{
+  align-self: center;
+  justify-self: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.main{
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+  align-self: center;
+  justify-items: center;
+  align-items: center ; 
+}
+.p1{
+  max-width: 250px;
+  text-align: center;
+  font-size: 1.2rem;
+}
+input{
+  padding: 10px;
+}
+.form-section>form{
+  display: flex;
+  margin-top:10px;
+  margin-bottom: 10px;
+}
+.form-section>form>button{
+  width :40px;
+  height: 40px;
+  font-size: 1.25rem;
+  font-style: bold;
+  text-align: center;
+  cursor: pointer;
+}
+.main>button{
+  height:40px;
+  padding-left: 20px;
+  padding-right: 20px;
+  font-size: 0.85rem;
+  background-color: rgba(75, 217, 118, 0.509);
+  color: black;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+footer{
+  margin-top: 20px;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
